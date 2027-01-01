@@ -1,0 +1,12 @@
+<resources>
+    <string name="app">越界鼠标</string>
+    <string name="explain">只在你确认配对后，将电脑鼠标操作转换为触摸、滑动或返回。只在本机判断前台应用以暂停敏感界面的操作。不读取页面文字，不录屏。可在通知栏或应用中随时停止连接。</string>
+    <style name="Theme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#F2F7F4</item>
+        <item name="android:colorAccent">#116954</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:statusBarColor">#F2F7F4</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">#163E35</item>
+    </style>
+</resources>
